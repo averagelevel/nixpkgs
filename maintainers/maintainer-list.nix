@@ -2688,6 +2688,12 @@
     githubId = 97070581;
     name = "averagebit";
   };
+  averagelevel = {
+    name = "Kai";
+    email = "i@averagelevel.org";
+    github = "averagelevel";
+    githubId = 	267019414;
+  };
   averdow = {
     email = "aaron@verdow.com";
     github = "AaronVerDow";
